@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SilentLoader.vcxproj" Id="ba359e76-1406-43c6-96d4-01ffc91713eb" />
+</Solution>
